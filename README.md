@@ -16,7 +16,7 @@ A responsive landing page for a fictional café with smooth scrolling, an offer 
 
 ---
 
-##  Task 2 — Portfolio Website (Madhumithaa Kathiravan)
+##  Task 2 — Portfolio Website (Madhumithaa Kathiravan Soundari)
 A personal portfolio site showcasing profile information, skills, projects, experience, and certifications.
 
 ### Features
